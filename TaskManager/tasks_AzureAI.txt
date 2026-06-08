@@ -1,0 +1,3 @@
+1,Azure 204 will be deprecated,Pending
+2,Az204 repclade by AZ200,Pending
+3,Azure AI Fundementals,Pending
